@@ -1,0 +1,8 @@
+{
+  "name": "Extension Environment",
+  "workspaceFolder": "/workspaces/webview-vueflow",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "postStartCommand": "npm install"
+}
