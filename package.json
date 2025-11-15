@@ -11,6 +11,14 @@
   "activationEvents": [
     "*"
   ],
+  "contributes": {
+    "commands": [
+        {
+            "command": "vueflowwebview.openWebview",
+            "title": "Open Webview"
+        }
+    ]
+  },
   "scripts": {
     "dev": "vite",
     "build:app": "vite build"
