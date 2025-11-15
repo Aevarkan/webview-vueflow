@@ -1,0 +1,18 @@
+{
+  "name": "webview",
+  "displayName": "webview-environment",
+  "version": "0.0.1",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "main": "extension/extension.cjs",
+  "activationEvents": ["*"],
+  "dependencies": {
+    "vscode": "^1.105.0"
+  },
+  "scripts": {
+    "build:app": "vite"
+  }
+}
