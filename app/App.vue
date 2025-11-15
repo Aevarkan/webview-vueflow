@@ -55,30 +55,30 @@ onConnect((connection) => {
   addEdges(connection)
 })
 
-// /**
-//  * To update a node or multiple nodes, you can
-//  * 1. Mutate the node objects *if* you're using `v-model`
-//  * 2. Use the `updateNode` method (from `useVueFlow`) to update the node(s)
-//  * 3. Create a new array of nodes and pass it to the `nodes` ref
-//  */
-// function updatePos() {
-//   nodes.value = nodes.value.map((node) => {
-//     return {
-//       ...node,
-//       position: {
-//         x: Math.random() * 400,
-//         y: Math.random() * 400,
-//       },
-//     }
-//   })
-// }
+/**
+ * To update a node or multiple nodes, you can
+ * 1. Mutate the node objects *if* you're using `v-model`
+ * 2. Use the `updateNode` method (from `useVueFlow`) to update the node(s)
+ * 3. Create a new array of nodes and pass it to the `nodes` ref
+ */
+function updatePos() {
+  nodes.value = nodes.value.map((node) => {
+    return {
+      ...node,
+      position: {
+        x: Math.random() * 400,
+        y: Math.random() * 400,
+      },
+    }
+  })
+}
 
-// /**
-//  * toObject transforms your current graph data to an easily persist-able object
-//  */
-// function logToObject() {
-//   console.log(toObject())
-// }
+/**
+ * toObject transforms your current graph data to an easily persist-able object
+ */
+function logToObject() {
+  console.log(toObject())
+}
 
 /**
  * Resets the current viewport transformation (zoom & pan)
@@ -99,9 +99,9 @@ function toggleDarkMode() {
     <VueFlow
       style="width: 100%; height: 100%;"
       :nodes="nodes"
-      :node-types="nodeTypes"
       :edges="edges"
       :class="{ dark }"
+      class="basic-flow"
       :default-viewport="{ zoom: 1.5 }"
       :min-zoom="0.2"
       :max-zoom="4"

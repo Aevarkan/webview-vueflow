@@ -8,11 +8,22 @@
     "vscode": "^1.105.0"
   },
   "main": "extension/extension.cjs",
-  "activationEvents": ["*"],
-  "dependencies": {
-    "vscode": "^1.105.0"
-  },
+  "activationEvents": [
+    "*"
+  ],
   "scripts": {
-    "build:app": "vite"
+    "dev": "vite",
+    "build:app": "vite build"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "vite": "^7.2.2"
+  },
+  "dependencies": {
+    "@vue-flow/background": "^1.3.2",
+    "@vue-flow/controls": "^1.1.3",
+    "@vue-flow/core": "^1.47.0",
+    "@vue-flow/minimap": "^1.5.4",
+    "vue": "^3.5.24"
   }
 }
